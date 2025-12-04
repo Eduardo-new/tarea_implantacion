@@ -18,6 +18,7 @@ cesaloz
 - [ruthoropeza03](https://github.com/ruthoropeza03)
 - [michiveruska](https://github.com/michiveruska)
 - [Saka kolade](https://github.com/fizzwic)
+- [Eduardo-new](https://github.com/Eduardo-new)
 - -[yassire](https://github.com/yyassire)
 - [Yuji]
 - [chega2003](https://github.com/chega2003)
