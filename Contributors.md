@@ -23,6 +23,7 @@ cesaloz
 - [chega2003](https://github.com/chega2003)
 - [Nei21ker](https://github.com/Nei21ker/ramafruit.git)
 - [AdrianLoaiza](Azalon70)
+- [Eduardo-new](https://github.com/Eduardo-new)
 - [AriJs-svg](https://github.com/AriJs-svg)
 - [BlacKSherU](https://github.com/BlacKSherU)
 - RoymerMatheus
